@@ -21,6 +21,11 @@ local brokenGlassSprite = nil
 local brokenGlassAudio = nil
 local brokenGlassCreated = false
 
+-- Gameover after growth
+local GAMEOVER_DELAY = 1.0
+local gameOverTimer = 0
+local gameOverTriggered = false
+
 ---@type Rigidbody
 local rigidbody
 
@@ -210,4 +215,13 @@ function showSamadi(dt)
 
     transform.scale.x = samadiStartScale.x + (SAMADI_TARGET_SCALE.x - samadiStartScale.x) * easedT
     transform.scale.y = samadiStartScale.y + (SAMADI_TARGET_SCALE.y - samadiStartScale.y) * easedT
+
+    -- Once growth has finished, wait GAMEOVER_DELAY seconds then load gameover
+    if t >= 1.0 and not gameOverTriggered then
+        gameOverTimer = gameOverTimer + dt
+        if gameOverTimer >= GAMEOVER_DELAY then
+            gameOverTriggered = true
+            Scene.load("gameover")
+        end
+    end
 end

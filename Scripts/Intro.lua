@@ -23,7 +23,7 @@ function nextText()
         return
     end
     index = index + 1
-    textComp.text = messages[index]
+    textComp.text = messages[index] .. " (Press SPACE)"
 end
 
 function init(data)

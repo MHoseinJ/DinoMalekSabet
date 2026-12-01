@@ -1,0 +1,23 @@
+{
+    "objects": [
+        {
+            "name": "TheText",
+            "transform": {},
+            "lua:Scripts/Intro.lua": {
+                "scripts": [
+                    "You Failed!",
+                    "Who cares!?",
+                    "Try Again!!"
+                ]
+            },
+            "text": {
+                "size": 50,
+                "color": {
+                    "r": 255,
+                    "g": 50,
+                    "b": 0
+                }
+            }
+        }
+    ]
+}
