@@ -10,6 +10,7 @@ local audio
 local GroundGameObject
 
 local isGrounded = false
+local isBedrocked = false
 
 local timer = 0
 local ran = false
@@ -31,6 +32,7 @@ function start()
     AudioSystem.load("jump", "Assets/yipee.mp3", false)
     AudioSystem.load("engine-start", "Assets/engine-start.wav", true)
     AudioSystem.load("engine-idle", "Assets/engine-idle.wav", false)
+    AudioSystem.load("samadi", "Assets/samadi_sound.mp3", true)
 
     audio = owner:addComponent("audio")
 
@@ -46,9 +48,11 @@ function start()
         return
     end
 
+
     owner.onCollisionEnter = function(other)
         if other.name == "BottomCollider" then
             Log.clear()
+            isBedrocked = true
         end
         isGrounded = true
         setJumpSquash(false)
@@ -88,4 +92,22 @@ function setJumpSquash(active)
     else
         scaleTarget = baseScale
     end
+end
+
+function showSamadi()
+    local samadi = Objects.create("samadi")
+    samadi.transform.position:set(5,-2)
+    samadi.transform.scale:set(0.5, 0.5)
+    samadi.transform.rotation = -30
+
+    ---@type Sprite
+    local samadiSp = samadi:addComponent("sprite")
+    samadiSp.zIndex = -100
+    print(samadiSp.zIndex)
+    samadiSp.path = "Assets/samadi.jpg"
+
+    ---@type Audio
+    local samadiAd = samadi:addComponent("audio")
+    samadiAd.volume = 128
+    samadiAd:Play("samadi", 1)
 end

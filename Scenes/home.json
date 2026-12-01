@@ -1,94 +1,22 @@
 {
-  "physics": {
-    "gravity": {
-      "x": 0.0,
-      "y": -30
-    }
-  },
-  "objects": [
-    {
-      "name": "Background",
-      "transform": {
-        "scale": {
-          "x": 0.5,
-          "y": 0.5
+    "objects": [
+        {
+            "name": "textObject",
+            "transform": {},
+            "lua:Scripts/Intro.lua": {
+                "scripts": [
+                    "Welcome to DinoMalekSabet!",
+                    "First of all, I created this game JUST for fun",
+                    "You mission is to help Samadi to save his car from falling",
+                    "You can jump using the UP ARROW key",
+                    "This is the only thing that you can interact with",
+                    "Press SPACE to start the game:"
+                ]
+            },
+            "text": {
+                "color": {"r": 100, "g": 255, "b": 50},
+                "size": 30
+            }
         }
-      },
-      "sprite": {
-        "texture": "Assets/background.jpg"
-      }
-    },
-    {
-      "name": "MainPlayer",
-      "transform": {
-        "position": {
-          "x": -1,
-          "y": 0
-        },
-        "scale": {
-          "x": 0.5,
-          "y": 0.8
-        }
-      },
-      "sprite": {
-        "texture": "Assets/car.png"
-      },
-      "boxCollider": {
-        "x": 1,
-        "y": 1
-      },
-      "rigidbody": {
-        "bodyType": "dynamic",
-        "density": 1
-      },
-      "lua:Scripts/Player.lua": {}
-    },
-
-    {
-      "name": "Ground",
-      "tag": "ground",
-      "transform": {
-        "position": {
-          "y": -3.5
-        },
-        "scale": {
-          "x": 0.5,
-          "y": 0.5
-        }
-      },
-      "sprite": {
-        "texture": "Assets/ground.png"
-      },
-      "animator": {
-        "play": "ground"
-      },
-      "boxCollider": {
-        "x": 10,
-        "y": 3
-      }
-    },
-
-    {
-      "name": "CactusGenerator",
-      "transform": {
-        "position": {
-          "x": 5,
-          "y": -1
-        }
-      },
-      "lua:Scripts/CactusGenerator.lua": {}
-    },
-    {
-      "name": "BottomCollider",
-      "transform": {
-        "position": {
-          "y": -6
-        }
-      },
-      "boxCollider": {
-        "x": 30,
-        "y": 2
-      }
-    }
-  ]
+    ]
 }
