@@ -1,17 +1,18 @@
-# DinoMelekSabet - a fun game for our class
+# DinoMalekSabet — A Fun Game for Our Class
 
-this is a hobby game for our class and testing the engine behind this project.
+DinoMalekSabet is a small hobby game developed for our class. It also serves as a practical project for testing and experimenting with the game engine behind it.
 
-## What we are gonna do next?
+## What's Next?
 
-this is V1.0 and nothing special avaiable but hopefully someday I'll do these things:
-- adding `Mohsen Dozd` to close window by robbing the player so there is no player and the games becomes useless so it will kill it self
-- adding character selection someday
-- expanding windows compateblity
-- adding more levels
+This is version 1.0. There's still a lot of room for improvement, and hopefully, I'll be able to add some of these features in future updates:
+
+- Mohsen Dozd — Adding Mohsen Dozd, who will steal the player and leave the game without anyone to play it, eventually causing the game to shut itself down.
+- Character Selection — Allowing players to choose their character.
+- Improved Windows Compatibility — Expanding compatibility with different Windows environments.
+- More Levels — Adding new levels and expanding the game's content.
 
 ## Contributors
 
-- Muhammad Hussein Jadidian — programminh and engine developer
-- Benyamin Banadakian — asset creator
-- Amir Abbas Samadi — voice actor
+- Muhammad Hussein Jadidian — Programming and Game Engine Development
+- Benyamin Banadakian — Asset Creation
+- Amir Abbas Samadi — Voice Acting
