@@ -9,3 +9,9 @@ this is V1.0 and nothing special avaiable but hopefully someday I'll do these th
 - adding character selection someday
 - expanding windows compateblity
 - adding more levels
+
+## Contributors
+
+- Muhammad Hussein Jadidian — programminh and engine developer
+- Benyamin Banadakian — asset creator
+- Amir Abbas Samadi — voice actor
